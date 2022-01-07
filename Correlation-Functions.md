@@ -100,7 +100,7 @@ combined_corr.fit(interval=(0,combined_corr.T-1,1), ansatz=combined_ansatz, inde
 is useful when varying the global fit via the fit range of one of the many correlation functions.
 
 If one wishes to modify the covariance matrix for a fit, it can be done by passing `COV_model=func`, 
-where the function `func` recieved the class object as argument and can returns the modified covariance matrix.
+where the function `func` recieves the class object as argument and returns the modified covariance matrix.
 See, for example, the `cov_block_diag` function in [analysis.py](../blob/master/analysis.py).
 
 
