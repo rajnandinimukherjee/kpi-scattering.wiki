@@ -18,7 +18,7 @@ resampling method is also available by specifying `sampler=jackknife`. Other met
 as functions of the data and passing them via `sampler` argument. The correlation matrix is also calculated
 and stored in `pion.CORR`.
 
-* __Case 2: Combined fits__. 
+* __Case 2: A combined set of correlation functions__. 
 
 Example: combined pion and C_Kpi correlator.
 Combined correlators can be created by passing the list of all the single correlation functions that
