@@ -41,3 +41,6 @@ in the page on correlation functions.
 contain functions and data from various references for estimating the systematic errors on the final
 value of the scattering length in each isospin channel. The errors are directly available as the dictionaries
 `errors` and `errors_pc` (percentage errors) once [run_through.py](../blob/master/run_through.py) is executed.
+
+A detailed explanation of the class object that stores correlation function data and processes it is given in 
+[correlation functions](https://github.com/rajnandinimukherjee/kpi-scattering/wiki/Correlation-Functions).
