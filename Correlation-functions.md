@@ -90,7 +90,7 @@ In [2]:
 * __Case 2: Combined fits__. 
 
 Example: combined pion and C_Kpi correlator:
-In this case, the fit interval is always `(0, corr.T, 1)` since the fit intervals of the individual
+In this case, the fit interval is always `(0, corr.T-1, 1)` since the fit intervals of the individual
 correlators that make up the combined one are stored within them. Using some predefined ansatz,
 ```
 combined_corr.fit(interval=(0,combined_corr.T-1,1), ansatz=combined_ansatz, index=1,
