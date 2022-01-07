@@ -9,4 +9,4 @@ these scripts and inspect the correlation functions as objects.
 
 The most important results can be viewed right away by running [run_through.py](https://github.com/rajnandinimukherjee/kpi-scattering/blob/master/run_through.py), 
 however, one can go through the entire analysis step-by-step if they wish using
-the other scripts provided. 
+the other scripts provided (see [Overview](https://github.com/rajnandinimukherjee/kpi-scattering/wiki/Project-overview)).
