@@ -127,5 +127,13 @@ information on the `t_min_range` and `fit_ints` used for the autofit.
 
 The vast information in this DataFrame can be plotted by calling `pion.autofit_plot()`. This generates a plot for each fit parameter
 and the variation in its value over different choices of t_min and fit interval. If there are any additional function calculated, it also
-plots their variations and generates histograms over their values.
+plots their variations and generates histograms over their values. Refer to the `autofit_plot()` function in [fit_routine.py](../blob/master/fit_routine.py) to see additional options.
 
+*__Case 2: Combined fits__. 
+
+Example: combined pion and C_Kpi correlator. In this case the autofit process loops over fit intervals of a specified individual correlator in the list of correlators passed to the combined correlation function. For example,
+```
+combined_corr.autofit(t_min_range=range(5,10), fit_ints=(10,20), ansatz=combined_ansatz, 
+                      index=1, guess=[2e+4,0.08,1,0.001])
+```
+loops over the various fit ranges of the individual correlator at index 1, ie, the C_Kpi correlation function. The fit interval of the pion is held constant - stored from before in `pion.interval`.
