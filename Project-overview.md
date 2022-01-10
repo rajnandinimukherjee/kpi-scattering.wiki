@@ -42,5 +42,10 @@ contain functions and data from various references for estimating the systematic
 value of the scattering length in each isospin channel. The errors are directly available as the dictionaries
 `errors` and `errors_pc` (percentage errors) once [run_through.py](../blob/master/run_through.py) is executed.
 
+* [ATW_study.py](../blob/master/ATW_study.py) runs a study on the sensitivity of the results to accounting for
+around-the-world (ATW) terms in the spectral decomposition of the correlation functions. It generates several
+plots which describe the time-dependent contributions of these ATW terms and their effect on the value of E_{K\pi}
+and hence the scattering length.
+
 A detailed explanation of the class object that stores correlation function data and processes it is given in 
 [correlation functions](https://github.com/rajnandinimukherjee/kpi-scattering/wiki/Correlation-Functions).
